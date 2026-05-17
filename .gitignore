@@ -1,0 +1,26 @@
+# Downloaded Hugging Face models — multi-GB binaries, never commit
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+
+# IDE / tooling
+.idea/
+.vscode/
+.claude/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs / scratch
+*.log
+*.tmp

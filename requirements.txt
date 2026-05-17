@@ -1,0 +1,12 @@
+gradio>=4.0
+transformers>=4.40
+torch
+huggingface_hub>=0.23
+soundfile
+librosa
+sentencepiece
+datasets
+accelerate
+truststore
+pip-system-certs
+imageio-ffmpeg
